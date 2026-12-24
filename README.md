@@ -6,7 +6,7 @@ nothing of the script, and no address: that comes from your script.
 
 ## Download
 
-1. Get `tsto-content-2.1.vpk` from the [download page](https://github.com/Thousandsum4452/tsto-content/releases) and install it with VitaShell. It takes the place of an older TSTO Content.
+1. Get `tsto-content.vpk` from the [download page](https://github.com/Thousandsum4452/tsto-content/releases/latest) and install it with VitaShell. It takes the place of an older TSTO Content.
 2. Get `downloadDlcs.py` from [DLC-Downloader](https://github.com/TappedOutReborn/DLC-Downloader) by TappedOutReborn and copy it to `ux0:data/tsto-vita`. **When a newer script comes out, copy it over the old one.** The app needs no update for that.
 3. Put the Vita on Wi-Fi and start the app. The top line shows the script it found. Choose what to download, the languages, then **Start the download**.
 
