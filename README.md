@@ -10,7 +10,7 @@ nothing of the script, and no address: that comes from your script.
 2. Get `downloadDlcs.py` from [DLC-Downloader](https://github.com/TappedOutReborn/DLC-Downloader) by TappedOutReborn and copy it to `ux0:data/tsto-vita`. **When a newer script comes out, copy it over the old one.** The app needs no update for that.
 3. Put the Vita on Wi-Fi and start the app. The top line shows the script it found. Choose what to download, the languages, then **Start the download**.
 
-Version 2.1 was tried on a real PS Vita: with Lite all 1048 files came down (773 MB), none failed, and TSTO Vita found them all.
+Version 2.1 was tried on a real PS Vita: with Lite all 1048 files came down (773 MB) and none failed.
 
 | Choice | What comes |
 | --- | --- |
